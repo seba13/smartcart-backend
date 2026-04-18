@@ -1,0 +1,19 @@
+{
+  "preset": "ts-jest",
+  "testEnvironment": "node",
+  "roots": ["<rootDir>/tests"],
+  "testMatch": ["**/*.test.ts"],
+  "moduleFileExtensions": ["ts", "js"],
+  "collectCoverageFrom": ["src/**/*.ts", "!src/**/*.d.ts"],
+  "coverageDirectory": "coverage",
+  "setupFiles": ["<rootDir>/tests/setup.ts"],
+  "globals": {
+    "ts-jest": {
+      "tsconfig": "<rootDir>/tsconfig.test.json"
+    }
+  },
+  "moduleNameMapper": {
+    "^../src/(.*)$": "<rootDir>/src/$1",
+    "^../../src/(.*)$": "<rootDir>/src/$1"
+  }
+}
